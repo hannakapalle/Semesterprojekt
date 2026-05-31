@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 44 25.0911" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Pfeil Auswahl">
+<line id="Line 1" y1="-2" x2="31.1127" y2="-2" transform="matrix(0.707107 0.707107 -0.634675 0.772779 0 3.09112)" stroke="var(--stroke-0, white)" stroke-width="4"/>
+<line id="Line 2" y1="-2" x2="31.1127" y2="-2" transform="matrix(-0.707107 0.707107 0.634675 0.772779 44 3.09112)" stroke="var(--stroke-0, white)" stroke-width="4"/>
+</g>
+</svg>

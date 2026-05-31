@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 1730 1160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Deko">
+<circle id="Kreis" cx="350" cy="350" r="350" fill="var(--fill-0, #145AC8)" fill-opacity="0.18"/>
+<circle id="Kreis_2" cx="1530" cy="960" r="200" fill="var(--fill-0, #00A0DC)" fill-opacity="0.26"/>
+<g id="Kreis_3">
+<circle cx="1428" cy="719" r="150" fill="var(--fill-0, #286EDC)" fill-opacity="0.43"/>
+<circle cx="1428" cy="719" r="149.5" stroke="var(--stroke-0, #50A0FF)" stroke-opacity="0.14"/>
+</g>
+<g id="Kreis_4">
+<circle cx="1428" cy="719" r="110" fill="var(--fill-0, #3C8CF0)" fill-opacity="0.55"/>
+<circle cx="1428" cy="719" r="109.5" stroke="var(--stroke-0, #64B4FF)" stroke-opacity="0.7"/>
+</g>
+</g>
+</svg>

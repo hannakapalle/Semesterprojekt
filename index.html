@@ -1,25 +1,71 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cocktail API</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Züri Wetter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@400;600&family=Lalezar&family=Inter:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <header>
-        <h1>Vorlage für interaktive Medien 2 :)</h1>
 
-    </header>
-    <main>
-        <h2>Main Content</h2>
-        <p>This is the main content of the page.</p>
+  <p class="bg-text" aria-hidden="true">ZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜRIZÜ</p>
 
-    </main>
-    <footer>
-        <p>This is the footer of the page.</p>
+  <img src="img/deko.svg" alt="" class="deko" aria-hidden="true">
 
-    </footer>
-    <script src="js/script.js" type="module"></script>
+  <main class="weather-app">
+    <div class="main-grid">
+
+      <div class="weather-card">
+        <div class="card-overlay"></div>
+        <div class="card-info">
+          <p class="card-label">Wetter</p>
+          <p class="card-date" id="current-date">--</p>
+          <div class="card-coords">
+            <span id="coords-text">47.3769° N&nbsp;&nbsp;8.5417° O</span>
+            <span class="card-city">(Züri)</span>
+          </div>
+        </div>
+        <div class="card-weather">
+          <img src="img/sonne_wolke_figma.png" alt="Wetter Icon" class="weather-icon" id="weather-icon">
+          <p class="card-temp"><span id="temperature">--</span>°Celsius</p>
+        </div>
+      </div>
+
+      <div class="side-tiles">
+        <div class="tile">
+          <div class="tile-accent"></div>
+          <p class="tile-label">LUFTFEUCHTIGKEIT</p>
+          <p class="tile-value"><span id="humidity">--</span> %</p>
+        </div>
+        <div class="tile">
+          <div class="tile-accent"></div>
+          <p class="tile-label">Niederschlag aktuell</p>
+          <p class="tile-value"><span id="rain">--</span> mm</p>
+          <div class="rain-drops" aria-hidden="true">
+            <img src="img/regentropfen.svg" alt="">
+            <img src="img/regentropfen.svg" alt="">
+            <img src="img/regentropfen.svg" alt="">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="wo-bisch-wrapper">
+      <button class="wo-bisch-btn" onclick="this.parentElement.classList.toggle('open')" aria-expanded="false">
+        <span>Wo bisch?</span>
+        <img src="img/pfeil.svg" alt="" class="arrow-img">
+      </button>
+      <div class="city-dropdown">
+        <a href="bern.html" class="city-option opt-bern">BERN</a>
+        <a href="basel.html" class="city-option opt-basel">BASEL</a>
+        <a href="luzern.html" class="city-option opt-luzern">LOZÄRN</a>
+        <a href="genf.html" class="city-option opt-genf">GENF</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js" type="module"></script>
 </body>
 </html>

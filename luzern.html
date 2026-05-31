@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lozärn Wetter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@400;600&family=Lalezar&family=Inter:wght@700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.3.0/dist/dotlottie-wc.js" type="module"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/city.css" />
+</head>
+<body class="page-luzern">
+
+  <div class="lottie-bg" aria-hidden="true" id="lottie-bg"></div>
+
+  <main class="city-page">
+
+    <div class="city-content-card">
+
+      <div class="city-weather-card">
+        <div class="city-card-overlay"></div>
+        <div class="city-card-info">
+          <p class="city-card-date" id="current-date">--</p>
+          <div class="city-card-coords">
+            <span>47.0505° N&nbsp;&nbsp;8.30546° O</span>
+            <span class="city-label">(LOZÄRN)</span>
+          </div>
+        </div>
+        <div class="city-card-weather">
+          <img src="img/sonne_wolke_figma.png" alt="Wetter Icon" class="city-weather-icon" id="weather-icon">
+          <p class="city-card-temp"><span id="temperature">--</span>°Celsius</p>
+        </div>
+      </div>
+
+      <p class="dialect-text">
+        Glöck gha! Lozärn isch nomme 52.4 Kilometer vo Zöri wäg.
+      </p>
+
+    </div>
+
+    <a href="index.html" class="btn-back">zrugg!</a>
+
+  </main>
+
+  <script src="js/luzern.js" type="module"></script>
+  <script>
+    const LOTTIE_URL = 'https://lottie.host/072707df-35a2-4784-843d-0e12611519a9/EKyXC0dVV4.lottie';
+    const W = 238, H = 203;
+    const bg = document.getElementById('lottie-bg');
+
+    function fillLottieBg() {
+      bg.innerHTML = '';
+      const cols = Math.ceil(window.innerWidth / W) + 1;
+      const rows = Math.ceil(window.innerHeight / H) + 1;
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const el = document.createElement('dotlottie-wc');
+          el.setAttribute('src', LOTTIE_URL);
+          el.setAttribute('autoplay', '');
+          el.setAttribute('loop', '');
+          el.style.cssText = `position:absolute;left:${c * W}px;top:${r * H}px;width:${W}px;height:${H}px;`;
+          bg.appendChild(el);
+        }
+      }
+    }
+
+    customElements.whenDefined('dotlottie-wc').then(fillLottieBg);
+  </script>
+</body>
+</html>
